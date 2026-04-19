@@ -1,5 +1,3 @@
-import Header from "@/components/Header/Header";
-import AboutPage from "./about/page";
 import LandingPage from "@/components/LandingPage/LandingPage";
 import Footer from "@/components/Footer/Footer";
 
